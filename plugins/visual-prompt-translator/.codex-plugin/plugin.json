@@ -1,0 +1,17 @@
+{
+  "name": "visual-prompt-translator",
+  "version": "1.0.0",
+  "description": "Natural-language to professional visual terminology and AI prompts.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "专业提示词生成器",
+    "shortDescription": "自然语言转专业术语与多平台 AI 提示词",
+    "longDescription": "理解视觉需求，提取专业设计术语，生成适配主流 AI 图像和视频工具的提示词。",
+    "developerName": "kaopue",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "把我的自然语言设计需求转成专业术语，并生成即梦 AI 提示词。",
+      "根据参考图生成适配 ChatGPT 图像生成和 Gemini 的编辑提示词。"
+    ]
+  }
+}
