@@ -59,3 +59,15 @@ Example requests:
 ## License
 
 No license has been added yet. All rights remain with the repository owner unless a license is added.
+
+
+## ChatGPT / Codex Plugin package
+
+A standards-based, skills-only Agent Plugin is also included under `plugins/visual-prompt-translator/`.
+
+- Portable manifest: `plugins/visual-prompt-translator/plugin.json`
+- Codex compatibility manifest: `plugins/visual-prompt-translator/.codex-plugin/plugin.json`
+- Bundled skill: `plugins/visual-prompt-translator/skills/visual-prompt-translator/SKILL.md`
+- GitHub marketplace manifest: `.agents/plugins/marketplace.json`
+
+The plugin contains reusable instructions and references only; it does not require an MCP server or external account connection. ChatGPT plan and workspace permissions still determine whether it can be installed and used. See `plugins/visual-prompt-translator/README.md` for setup notes.
