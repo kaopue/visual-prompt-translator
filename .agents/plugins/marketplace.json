@@ -1,0 +1,22 @@
+{
+  "name": "kaopue-plugins",
+  "interface": {
+    "displayName": "kaopue Plugins"
+  },
+  "plugins": [
+    {
+      "name": "visual-prompt-translator",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kaopue/visual-prompt-translator.git",
+        "path": "./plugins/visual-prompt-translator",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
