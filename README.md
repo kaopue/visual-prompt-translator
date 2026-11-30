@@ -71,3 +71,12 @@ A standards-based, skills-only Agent Plugin is also included under `plugins/visu
 - GitHub marketplace manifest: `.agents/plugins/marketplace.json`
 
 The plugin contains reusable instructions and references only; it does not require an MCP server or external account connection. ChatGPT plan and workspace permissions still determine whether it can be installed and used. See `plugins/visual-prompt-translator/README.md` for setup notes.
+
+
+### Install in ChatGPT
+
+The repository includes a skills-only Agent Plugin package under `plugins/visual-prompt-translator/` and a GitHub marketplace manifest at `.agents/plugins/marketplace.json`.
+
+A GitHub repository alone does not install a plugin into ChatGPT. For individual users, package the plugin folder as a ZIP (with `plugin.json` at the ZIP root), upload it through the OpenAI Platform Plugins portal, complete identity verification and review, then publish it to the universal Plugins Directory. For managed Business, Enterprise, or Edu workspaces, an administrator can import this repository's GitHub marketplace.
+
+See [Plugin installation and publishing notes](plugins/visual-prompt-translator/README.md). Personal Skills access and plugin installation remain subject to plan and workspace availability.
