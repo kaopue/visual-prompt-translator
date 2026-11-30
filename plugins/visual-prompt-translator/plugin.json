@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "visual-prompt-translator",
+  "version": "1.0.0",
+  "description": "Turn natural-language visual briefs into professional design terminology and platform-adapted AI image and video prompts.",
+  "author": {
+    "name": "kaopue"
+  },
+  "homepage": "https://github.com/kaopue/visual-prompt-translator",
+  "repository": "https://github.com/kaopue/visual-prompt-translator",
+  "keywords": [
+    "visual-design",
+    "prompt-engineering",
+    "image-generation",
+    "video-generation",
+    "design-terminology"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "专业提示词生成器",
+        "shortDescription": "自然语言转专业术语与多平台 AI 提示词",
+        "longDescription": "理解口语化视觉需求，提取准确的设计术语，并生成适配即梦 AI、FLUX、ChatGPT 图像生成和 Gemini 的完整提示词。支持参考图编辑、包装、品牌、LOGO、徽章、插画与视频提示词。",
+        "developerName": "kaopue",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "把我的自然语言设计需求转成专业术语，并生成即梦 AI 提示词。",
+          "根据我上传的参考图，分别生成适配 FLUX、ChatGPT 图像生成和 Gemini 的编辑提示词。"
+        ]
+      }
+    }
+  }
+}
