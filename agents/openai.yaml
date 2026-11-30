@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Prompt Translator"
+  short_description: "Turn natural-language briefs into professional AI prompts."
+  default_prompt: "把我的自然语言需求转译为专业设计术语，并生成适配即梦 AI、FLUX、ChatGPT 图像生成和 Gemini 的可直接使用提示词。保留所有硬性要求。"
